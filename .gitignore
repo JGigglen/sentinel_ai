@@ -1,0 +1,22 @@
+# API Keys and Secrets
+.env
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Build and Distribution folders
+dist/
+build/
+*.spec
+
+# Local Data (The tickets you've caught)
+clearframe/tickets/incoming/*
+clearframe/tickets/vault/*
+!clearframe/tickets/incoming/.gitkeep
+!clearframe/tickets/vault/.gitkeep
+
+# Python Cache
+__pycache__/
+*.py[cod]
